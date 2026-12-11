@@ -3070,6 +3070,7 @@ MiJO
 Mikoto
 MiLK
 MiLLENiUM
+MiLQ
 MiM
 MiMESiS
 MiMiC
@@ -3227,6 +3228,7 @@ MVGroup.org
 MVM
 mVmHD
 MVN
+MvnC
 MVP
 MVS
 MW
